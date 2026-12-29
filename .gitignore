@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Labels contain names and addresses - never commit them
+*.pdf
